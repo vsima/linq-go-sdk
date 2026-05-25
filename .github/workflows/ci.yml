@@ -33,7 +33,7 @@ jobs:
         run: go test -race -timeout 120s -coverprofile=coverage.txt -covermode=atomic ./...
       - name: Upload coverage
         if: matrix.os == 'ubuntu-latest' && matrix.go == '1.26'
-        uses: codecov/codecov-action@57e3a136b779b570ffcdbf80b3bdc90e7fab3de2  # v6
+        uses: codecov/codecov-action@e79a6962e0d4c0c17b229090214935d2e33f8354  # v6
         with:
           files: ./coverage.txt
           token: ${{ secrets.CODECOV_TOKEN }}
